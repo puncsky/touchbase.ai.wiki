@@ -19,9 +19,10 @@ Welcome to the web-rebinder-v2 wiki!
 
 * Improve profile editor, cleanup for collaboration, and user experiences
 * User Onboarding
+* Interoperbility
 * Reminder 
 * Coaching Tips
-
+* mobile
 
 ## Competitive Landscape
 
