@@ -17,6 +17,7 @@ Welcome to the web-rebinder-v2 wiki!
 
 ### UP NEXT
 
+* Improve profile editor, cleanup for collaboration, and user experiences
 * User Onboarding
 * Reminder 
 * Coaching Tips
