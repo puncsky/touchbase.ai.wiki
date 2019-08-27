@@ -1,3 +1,29 @@
 Welcome to the web-rebinder-v2 wiki!
 
-* Roadmap and Progress
+## Roadmap and Progress
+
+### PROGRESS
+
+* Product definition
+* Initial market analysis & product positioning
+* Initial monetization methods
+* rebinder.co reserved
+* Minimal Remarkable Product development
+* Baseball cards and table
+* Meeting notepad
+* Sign in & sign up
+* migration and prepare mobile APIs
+* Initial Landing page
+
+## UP NEXT
+
+* User Onboarding
+* Reminder 
+* Coaching Tips
+
+
+## Competitive Landscape
+
+* Airtable
+* https://getdex.com
+* https://conduithq.com
