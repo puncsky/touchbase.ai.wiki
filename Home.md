@@ -12,10 +12,10 @@ Welcome to the web-rebinder-v2 wiki!
 * Baseball cards and table
 * Meeting notepad
 * Sign in & sign up
-* migration and prepare mobile APIs
+* migration to GraphQL, typescript and prepare mobile APIs
 * Initial Landing page
 
-## UP NEXT
+### UP NEXT
 
 * User Onboarding
 * Reminder 
