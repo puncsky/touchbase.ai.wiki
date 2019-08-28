@@ -14,6 +14,8 @@ Welcome to the web-rebinder-v2 wiki!
 * Sign in & sign up
 * migration to GraphQL, typescript and prepare mobile APIs
 * Initial Landing page
+* [mobile] prepare mobile app repo, setup basic react/redux/apollo-gql utils
+* [mobile] add sign in / sign up
 
 ### UP NEXT
 
