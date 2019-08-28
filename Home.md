@@ -1,5 +1,7 @@
 Welcome to the web-rebinder-v2 wiki!
 
+Rebinder = contact book + notebook + coach + content sharing platform - social network
+
 ## Roadmap and Progress
 
 ### PROGRESS
