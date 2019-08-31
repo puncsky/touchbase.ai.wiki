@@ -30,6 +30,12 @@ Rebinder = contact book + notebook + coach + content sharing platform - social n
 
 ## Competitive Landscape
 
+Personal CRM
+
 * Airtable
 * https://getdex.com
 * https://conduithq.com
+
+CRM
+
+* https://wobaka.com
