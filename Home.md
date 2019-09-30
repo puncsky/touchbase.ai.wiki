@@ -23,6 +23,7 @@ Rebinder = contact book + notebook + coach + content sharing platform - social n
 
 * Improve profile editor, cleanup for collaboration, and user experiences
 * User Onboarding
+* Daily Posts (recommended articles)
 * Interoperbility
 * Reminder 
 * Coaching Tips
