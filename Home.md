@@ -40,4 +40,5 @@ Personal CRM
 
 CRM
 
+* Hubspot
 * https://wobaka.com
