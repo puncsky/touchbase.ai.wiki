@@ -30,7 +30,7 @@ GuanxiLab = contact book + notebook + coach + content sharing platform - social 
 * Coaching Tips
 * mobile
 
-## Competitive Landscape
+## Competitors
 
 Personal CRM
 
@@ -38,6 +38,11 @@ Personal CRM
 * https://getdex.com
 * https://conduithq.com
 * https://coda.io/
+* followup.cc
+* plum contact
+* micro crm
+* getbond.co
+* friendlyreminder.me (out of business)
 
 CRM
 
