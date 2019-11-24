@@ -37,6 +37,7 @@ Personal CRM
 * Airtable
 * https://getdex.com
 * https://conduithq.com
+* https://coda.io/
 
 CRM
 
