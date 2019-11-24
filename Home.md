@@ -1,6 +1,4 @@
-Welcome to the web-rebinder-v2 wiki!
-
-Rebinder = contact book + notebook + coach + content sharing platform - social network
+GuanxiLab = contact book + notebook + coach + content sharing platform - social network
 
 ## Roadmap and Progress
 
@@ -18,6 +16,7 @@ Rebinder = contact book + notebook + coach + content sharing platform - social n
 * Initial Landing page
 * [mobile] prepare mobile app repo, setup basic react/redux/apollo-gql utils
 * [mobile] add sign in / sign up
+* migrate to guanxilab
 
 ### UP NEXT
 
