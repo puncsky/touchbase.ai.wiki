@@ -20,6 +20,7 @@ GuanxiLab = contact book + notebook + coach + content sharing platform - social 
 
 ### UP NEXT
 
+* tagging
 * retention
     * Daily Posts (recommended articles)
     * Reminder 
