@@ -23,6 +23,7 @@ GuanxiLab = contact book + notebook + coach + content sharing platform - social 
 * retention
     * Daily Posts (recommended articles)
     * Reminder 
+* @at person's name
 * Improve profile editor, cleanup for collaboration, and user experiences
 * User Onboarding
 * permissions manager
