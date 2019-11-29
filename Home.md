@@ -20,6 +20,8 @@ GuanxiLab = contact book + notebook + coach + content sharing platform - social 
 
 ### UP NEXT
 
+v1
+
 * tagging
 * retention
     * Daily Posts (recommended articles)
@@ -27,6 +29,9 @@ GuanxiLab = contact book + notebook + coach + content sharing platform - social 
 * @at person's name
 * Improve profile editor, cleanup for collaboration, and user experiences
 * User Onboarding
+
+v2
+
 * permissions manager
 * Interoperbility
 * Coaching Tips
