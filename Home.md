@@ -36,23 +36,3 @@ v2
 * Interoperbility
 * Coaching Tips
 * mobile
-
-## Competitors
-
-Personal CRM
-
-* Airtable
-* https://getdex.com
-* https://conduithq.com
-* https://coda.io/
-* followup.cc
-* plum contact
-* micro crm
-* getbond.co
-* friendlyreminder.me (out of business)
-* monica crm
-
-CRM
-
-* Hubspot
-* https://wobaka.com
